@@ -1,0 +1,1 @@
+{"functions":[{"bundler":"nft","buildData":{"runtimeAPIVersion":1},"mainFile":"/workspace/passionplay-ai-co-pilot/netlify/functions/gemini.js","name":"gemini","priority":10,"runtimeVersion":"nodejs22.x","path":"/workspace/passionplay-ai-co-pilot/.netlify/functions/gemini.zip","runtime":"js"}],"system":{"arch":"x64","platform":"linux"},"timestamp":1754204801866,"version":1}
