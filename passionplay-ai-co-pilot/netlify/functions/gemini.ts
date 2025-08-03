@@ -78,7 +78,9 @@ const handler: Handler = async (event: HandlerEvent, context: HandlerContext) =>
         }
       });
 
-      const parsed = JSON.parse(response.text.trim());
+      // The GenAI SDK currently types the `text` property as optional. However, for successful responses it is always present.
+      // We assert its presence here to satisfy TypeScript’s strict null-checks.
+      const parsed = JSON.parse((response as { text: string }).text.trim());
       const suggestions = parsed.suggestions.map((s: { suggestion: string; }) => s.suggestion);
       
       return { statusCode: 200, body: JSON.stringify({ suggestions }) };
